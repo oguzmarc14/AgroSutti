@@ -47,9 +47,9 @@ function initNavigation() {
         const currentSrc = navLogo.getAttribute('src') || '';
 
         if (shouldBeDark) {
-          navLogo.setAttribute('src', currentSrc.replace('logo-agro-sutti-bco.png', 'logo-agro sutti.png'));
+          navLogo.setAttribute('src', currentSrc.replace('logo-agro-sutti-bco.webp', 'logo-agro-sutti.webp'));
         } else {
-          navLogo.setAttribute('src', currentSrc.replace('logo-agro sutti.png', 'logo-agro-sutti-bco.png'));
+          navLogo.setAttribute('src', currentSrc.replace('logo-agro-sutti.webp', 'logo-agro-sutti-bco.webp'));
         }
       }
     }
